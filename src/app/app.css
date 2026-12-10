@@ -1,0 +1,40 @@
+:host{
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header{
+  background-color: #b38b9e;
+  display: flex;
+  padding: 10px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header a {
+  color: black;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+footer{
+  background-color: #543242;
+  padding: 10px;
+  color:whitesmoke;
+}
+
+.router-outlet{
+  flex: 1;
+}
+
+nav a {
+  margin-left: 20px;
+  color: black;
+  text-decoration: none;
+}
+
+nav a.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
