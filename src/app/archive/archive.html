@@ -1,18 +1,18 @@
 <div class="container">
   <h2>Archive</h2>
-  <div class="tasks">
-    @for (task of tasks; track task.id) {
-      <div class="task">
-        <div class="title">{{ task.title }}</div>
-        <div class="deadline">
-          @if (task.deadline) {
-            <span>{{ task.deadline }}</span>
-          }
-        </div>
-        <div class="actions">
-          <button (click)="delete(task)">Delete</button>
-        </div>
-      </div>
-    }
-  </div>
+  @for (task of tasks; track task.id) {
+    <mat-card>
+      <mat-card-header>
+        @if (task.deadline) {
+          <mat-card-subtitle>{{ task.deadline | date: 'yyyy-MM-dd' }}</mat-card-subtitle>
+        }
+        <mat-card-title>{{ task.title }}</mat-card-title>
+      </mat-card-header>
+      <mat-card-actions align="end">
+        <button mat-icon-button (click)="delete(task)">
+          <mat-icon>delete</mat-icon>
+        </button>
+      </mat-card-actions>
+    </mat-card>
+  }
 </div>

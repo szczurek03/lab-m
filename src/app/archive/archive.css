@@ -3,24 +3,6 @@
   margin: 0 auto;
   padding-top: 20px;
 }
-
-.task {
-  display: flex;
-  border: 1px solid black;
-  padding: 10px;
-  margin-bottom: 10px;
+mat-card {
+  margin-bottom: 12px;
 }
-
-.title {
-  flex: 1;
-}
-
-.deadline span {
-  background: orange;
-  padding: 5px;
-}
-
-.actions {
-  margin-left: 20px;
-}
-

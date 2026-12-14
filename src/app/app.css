@@ -1,40 +1,25 @@
-:host{
+:host {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
 }
 
-header{
-  background-color: #b38b9e;
-  display: flex;
-  padding: 10px;
-  justify-content: space-between;
-  align-items: center;
+.spacer {
+  flex: 1 1 auto;
 }
-
-header a {
-  color: black;
-  text-decoration: none;
-  font-size: 20px;
+mat-toolbar {
+  background: var(--mat-sys-primary);
+  color: var(--mat-sys-on-primary);
+  --mat-chip-label-text-color: var(--mat-sys-on-primary);
+  --mat-chip-outline-color: var(--mat-sys-on-primary);
 }
 
 footer{
-  background-color: #543242;
   padding: 10px;
-  color:whitesmoke;
+  background: var(--mat-sys-primary);
+  color: var(--mat-sys-on-primary);
 }
 
 .router-outlet{
   flex: 1;
-}
-
-nav a {
-  margin-left: 20px;
-  color: black;
-  text-decoration: none;
-}
-
-nav a.active {
-  font-weight: bold;
-  text-decoration: underline;
 }
